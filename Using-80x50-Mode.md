@@ -89,4 +89,4 @@ _color_code
 
 Result:
 
-<img width="1433" height="1149" alt="image" src="https://github.com/user-attachments/assets/622b08a6-0d63-4283-8c0b-528d880bc0dc" />
+<img width="1433" alt="image" src="https://github.com/user-attachments/assets/622b08a6-0d63-4283-8c0b-528d880bc0dc" />
